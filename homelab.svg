@@ -1,345 +1,349 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1420" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges" font-family="'VT323', 'JetBrains Mono', Consolas, ui-monospace, monospace" role="img" aria-labelledby="t d" class="labmap">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2248" preserveAspectRatio="xMidYMid meet" shape-rendering="crispEdges" font-family="'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" role="img" aria-labelledby="t d" class="labmap">
 <title id="t">Lester's homelab map</title><desc id="d">Cloudflare and Tailscale at the edge, an ISP router and one flat LAN, a Proxmox host running a VM per role (dns, caddy with Traefik, hub, vault, ops, auto) and a Windows desktop for media. Each VM shows a live status light when the live feed is fresh; otherwise this is a static map.</desc>
 <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#132013" stroke-width="1"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0H6V3H10V7H6V10H0z" fill="#00ff41"/></marker></defs>
 <style>.labmap .lamp{fill:#3a4a3a}.labmap .led[data-s=up] .lamp{fill:#00ff41;animation:lb 2.4s steps(1) infinite}.labmap .led[data-s=up] .word{fill:#00ff41}.labmap .led[data-s=warn] .lamp{fill:#ffd23f}.labmap .led[data-s=warn] .word{fill:#ffd23f}.labmap .led[data-s=down] .lamp{fill:#ff4d4d;animation:lb .8s steps(1) infinite}.labmap .led[data-s=down] .word{fill:#ff4d4d}.labmap .led[data-s=off] .word{fill:#7fa88a}.labmap .seg-on{fill:#00ff41}.labmap .seg-hot{fill:#ffd23f}.labmap .live-on{display:none}.labmap.is-live .live-on{display:inline}.labmap.is-live .live-off{display:none}.labmap .beat{animation:lb 2s steps(1) infinite}@keyframes lb{0%,92%{opacity:1}93%,100%{opacity:.35}}@media (prefers-reduced-motion:reduce){.labmap .lamp{animation:none!important}}</style>
-<rect width="1800" height="1420" fill="#141614"/>
-<rect width="1800" height="1420" fill="url(#grid)"/>
+<rect width="1800" height="2248" fill="#141614"/>
+<rect width="1800" height="2248" fill="url(#grid)"/>
 <g filter="url(#glow)">
-<text x="40" y="70" font-size="34" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">HOMELAB//NET</text>
+<text x="40" y="84" font-size="40" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">HOMELAB//NET</text>
 </g>
-<text x="472" y="66" font-size="30" fill="#c8ffd4" text-anchor="start">network map</text>
-<text x="40" y="102" font-size="22" fill="#7fa88a" text-anchor="start">&gt; one Proxmox host, a VM per role, one Windows desktop, managed as code</text>
-<polygon points="1186,34 1754,34 1754,40 1760,40 1760,110 1754,110 1754,116 1186,116 1186,110 1180,110 1180,40 1186,40" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="540" y="80" font-size="34" fill="#c8ffd4" text-anchor="start">network map</text>
+<text x="40" y="132" font-size="24" fill="#7fa88a" text-anchor="start">&gt; one Proxmox host, a VM per role, one Windows desktop, managed as code</text>
+<polygon points="1166,30 1754,30 1754,36 1760,36 1760,146 1754,146 1754,152 1166,152 1166,146 1160,146 1160,36 1166,36" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
 <g class="live-off">
-<rect x="1200" y="58" width="16" height="16" fill="none" stroke="#7fa88a" stroke-width="2"/>
-<text x="1230" y="74" font-size="14" fill="#7fa88a" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">STATIC MAP</text>
-<text x="1200" y="104" font-size="20" fill="#7fa88a" text-anchor="start">live feed offline · last known layout</text>
+<rect x="1184" y="58" width="18" height="18" fill="none" stroke="#7fa88a" stroke-width="2"/>
+<text x="1216" y="76" font-size="16" fill="#7fa88a" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">STATIC MAP</text>
+<text x="1184" y="128" font-size="22" fill="#7fa88a" text-anchor="start">live feed offline · last known layout</text>
 </g><g class="live-on" display="none">
-<rect class="beat" x="1200" y="58" width="16" height="16" fill="#00ff41"/>
-<text x="1230" y="74" font-size="14" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">LIVE</text>
-<text x="1300" y="74" font-size="20" fill="#7dff9e" text-anchor="start" class="ago">pve · updated --</text>
-<text x="1200" y="102" font-size="20" fill="#7fa88a" text-anchor="start">cpu</text>
+<rect class="beat" x="1184" y="58" width="18" height="18" fill="#00ff41"/>
+<text x="1216" y="76" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">LIVE</text>
+<text x="1300" y="76" font-size="22" fill="#7dff9e" text-anchor="start" class="ago">pve · updated --</text>
+<text x="1184" y="121" font-size="22" fill="#7fa88a" text-anchor="start">cpu</text>
 <g class="meter" data-k="cpu">
-<rect x="1240" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1250" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1260" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1270" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1280" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1290" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1300" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1310" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1320" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1330" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1340" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1350" y="88" width="7" height="16" fill="#3a4a3a"/>
+<rect x="1238" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1249" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1260" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1271" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1282" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1293" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1304" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1315" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1326" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1337" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1348" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1359" y="104" width="8" height="18" fill="#3a4a3a"/>
 </g>
-<text x="1366" y="102" font-size="20" fill="#7fa88a" text-anchor="start" class="pct" data-k="cpu">--%</text>
-<text x="1460" y="102" font-size="20" fill="#7fa88a" text-anchor="start">mem</text>
+<text x="1378" y="121" font-size="22" fill="#7fa88a" text-anchor="start" class="pct" data-k="cpu">--%</text>
+<text x="1480" y="121" font-size="22" fill="#7fa88a" text-anchor="start">mem</text>
 <g class="meter" data-k="mem">
-<rect x="1500" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1510" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1520" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1530" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1540" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1550" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1560" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1570" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1580" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1590" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1600" y="88" width="7" height="16" fill="#3a4a3a"/>
-<rect x="1610" y="88" width="7" height="16" fill="#3a4a3a"/>
+<rect x="1534" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1545" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1556" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1567" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1578" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1589" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1600" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1611" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1622" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1633" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1644" y="104" width="8" height="18" fill="#3a4a3a"/>
+<rect x="1655" y="104" width="8" height="18" fill="#3a4a3a"/>
 </g>
-<text x="1626" y="102" font-size="20" fill="#7fa88a" text-anchor="start" class="pct" data-k="mem">--%</text>
+<text x="1674" y="121" font-size="22" fill="#7fa88a" text-anchor="start" class="pct" data-k="mem">--%</text>
 </g>
-<path d="M95 255 h-18 v-18 h-12 v-30 h18 v-18 h30 v-18 h48 v18 h30 v-12 h42 v18 h18 v30 h12 v30 z" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="178" y="218" font-size="12" fill="#d8ffe0" text-anchor="middle" font-family="'Press Start 2P', 'VT323', monospace">INTERNET</text>
-<text x="178" y="242" font-size="20" fill="#7fa88a" text-anchor="middle">ISP fiber</text>
-<polygon points="336,150 884,150 884,156 890,156 890,374 884,374 884,380 336,380 336,374 330,374 330,156 336,156" fill="#1e241e" stroke="#ffb347" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="350" y="184" font-size="14" fill="#ffb347" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">CLOUDFLARE</text>
-<text x="530" y="184" font-size="20" fill="#7fa88a" text-anchor="start">DNS, registrar, edge</text>
-<text x="350" y="216" font-size="20" fill="#d8ffe0" text-anchor="start">Pages: this site + its live status API</text>
-<text x="350" y="240" font-size="20" fill="#d8ffe0" text-anchor="start">Email Routing -&gt; my inbox</text>
-<text x="350" y="264" font-size="20" fill="#d8ffe0" text-anchor="start">Tunnel + Access: one private service,</text>
-<text x="370" y="288" font-size="20" fill="#7fa88a" text-anchor="start">outbound only, sign-in required</text>
-<text x="350" y="312" font-size="20" fill="#d8ffe0" text-anchor="start">*.buenaobra.net -&gt; proxy, tailnet only</text>
-<text x="350" y="336" font-size="20" fill="#d8ffe0" text-anchor="start">Let's Encrypt DNS-01, one wildcard cert</text>
-<text x="350" y="366" font-size="18" fill="#7fa88a" text-anchor="start">no open ports at home · DNSSEC · DMARC</text>
-<polygon points="916,150 1344,150 1344,156 1350,156 1350,374 1344,374 1344,380 916,380 916,374 910,374 910,156 916,156" fill="#1e241e" stroke="#5ad1ff" stroke-width="2" stroke-dasharray="8 6"/>
-<text x="930" y="184" font-size="14" fill="#5ad1ff" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">TAILSCALE</text>
-<text x="1100" y="184" font-size="20" fill="#7fa88a" text-anchor="start">WireGuard mesh</text>
-<text x="930" y="216" font-size="20" fill="#d8ffe0" text-anchor="start">Servers tagged, my devices join</text>
-<text x="930" y="242" font-size="20" fill="#d8ffe0" text-anchor="start">Least-privilege grants, tested</text>
-<text x="950" y="268" font-size="20" fill="#7fa88a" text-anchor="start">on every save</text>
-<text x="930" y="294" font-size="20" fill="#d8ffe0" text-anchor="start">Away from home: same names work</text>
-<text x="930" y="320" font-size="20" fill="#d8ffe0" text-anchor="start">Vaultwarden is reachable only here</text>
-<polygon points="1376,150 1754,150 1754,156 1760,156 1760,374 1754,374 1754,380 1376,380 1376,374 1370,374 1370,156 1376,156" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
-<text x="1390" y="184" font-size="14" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">LEGEND</text>
-<polyline points="1390,212 1450,212" fill="none" stroke="#00ff41" stroke-width="4"/>
-<text x="1464" y="218" font-size="20" fill="#d8ffe0" text-anchor="start">Ethernet, 1 Gbps LAN</text>
-<polyline points="1390,244 1450,244" fill="none" stroke="#5ad1ff" stroke-width="4" stroke-dasharray="4 6"/>
-<text x="1464" y="250" font-size="20" fill="#d8ffe0" text-anchor="start">Tailscale, encrypted</text>
-<rect x="1390" y="268" width="16" height="16" fill="#00ff41"/>
-<text x="1416" y="282" font-size="20" fill="#00ff41" text-anchor="start">UP</text>
-<text x="1490" y="282" font-size="20" fill="#d8ffe0" text-anchor="start">running</text>
-<rect x="1390" y="296" width="16" height="16" fill="#ffd23f"/>
-<text x="1416" y="310" font-size="20" fill="#ffd23f" text-anchor="start">WARN</text>
-<text x="1490" y="310" font-size="20" fill="#d8ffe0" text-anchor="start">partly up</text>
-<rect x="1390" y="324" width="16" height="16" fill="#ff4d4d"/>
-<text x="1416" y="338" font-size="20" fill="#ff4d4d" text-anchor="start">DOWN</text>
-<text x="1490" y="338" font-size="20" fill="#d8ffe0" text-anchor="start">down</text>
-<text x="1390" y="366" font-size="18" fill="#7fa88a" text-anchor="start">lights show only while the feed is live</text>
-<polygon points="126,410 554,410 554,416 560,416 560,474 554,474 554,480 126,480 126,474 120,474 120,416 126,416" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
-<text x="140" y="442" font-size="14" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">ISP ROUTER</text>
-<text x="140" y="468" font-size="19" fill="#7fa88a" text-anchor="start">gateway, DHCP reservations, one flat LAN</text>
-<polyline points="178,256 178,410" fill="none" stroke="#00ff41" stroke-width="4"/>
-<polyline points="60,520 1740,520" fill="none" stroke="#00ff41" stroke-width="4"/>
-<polyline points="340,480 340,520" fill="none" stroke="#00ff41" stroke-width="4"/>
-<text x="1740" y="508" font-size="20" fill="#7dff9e" text-anchor="end">home LAN · 1 Gbps</text>
-<polygon points="46,560 1154,560 1154,566 1160,566 1160,1194 1154,1194 1154,1200 46,1200 46,1194 40,1194 40,566 46,566" fill="#171a17" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 6"/>
-<text x="60" y="596" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">PVE</text>
-<text x="140" y="594" font-size="24" fill="#d8ffe0" text-anchor="start">Proxmox VE</text>
-<text x="60" y="622" font-size="20" fill="#7fa88a" text-anchor="start">a VM per role · Docker Compose inside · all of it in git</text>
-<polyline points="600,520 600,560" fill="none" stroke="#00ff41" stroke-width="4"/>
-<polygon points="66,642 404,642 404,648 410,648 410,796 404,796 404,802 66,802 66,796 60,796 60,648 66,648" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="60" y="648" width="6" height="148" fill="#00ff41"/>
-<text x="80" y="674" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">dns</text>
-<g class="led" data-node="dns"><rect class="lamp" x="318" y="658" width="16" height="16" fill="#3a4a3a"/><rect x="322" y="662" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="342" y="672" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="144" y="657" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="151" y="673" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="80" y="698" font-size="20" fill="#7fa88a" text-anchor="start">name resolution</text>
-<rect x="80" y="708" width="310" height="2" fill="#3d453d"/>
-<rect x="82" y="723" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="734" font-size="21" fill="#d8ffe0" text-anchor="start">AdGuard Home</text>
-<text x="212.8" y="734" font-size="19" fill="#7fa88a" text-anchor="start">DNS, ad blocking</text>
-<text x="104" y="756" font-size="19" fill="#7fa88a" text-anchor="start">*.buenaobra.net -&gt; proxy</text>
-<rect x="82" y="767" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="778" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
-<text x="212.8" y="778" font-size="19" fill="#7fa88a" text-anchor="start">metrics</text>
-<polygon points="431,642 769,642 769,648 775,648 775,818 769,818 769,824 431,824 431,818 425,818 425,648 431,648" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="425" y="648" width="6" height="170" fill="#00ff41"/>
-<text x="445" y="674" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">caddy</text>
-<g class="led" data-node="proxy"><rect class="lamp" x="683" y="658" width="16" height="16" fill="#3a4a3a"/><rect x="687" y="662" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="707" y="672" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="541" y="657" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="548" y="673" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="445" y="698" font-size="20" fill="#7fa88a" text-anchor="start">the front door (Traefik)</text>
-<rect x="445" y="708" width="310" height="2" fill="#3d453d"/>
-<rect x="447" y="723" width="8" height="8" fill="#00ff41"/>
-<text x="465" y="734" font-size="21" fill="#d8ffe0" text-anchor="start">Traefik</text>
-<text x="535.8" y="734" font-size="19" fill="#7fa88a" text-anchor="start">reverse proxy, HTTPS</text>
-<text x="469" y="756" font-size="19" fill="#7fa88a" text-anchor="start">wildcard cert, Let's Encrypt DNS-01</text>
-<text x="469" y="778" font-size="19" fill="#7fa88a" text-anchor="start">forward auth -&gt; Tinyauth</text>
-<rect x="447" y="789" width="8" height="8" fill="#00ff41"/>
-<text x="465" y="800" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
-<text x="577.8" y="800" font-size="19" fill="#7fa88a" text-anchor="start">metrics</text>
-<polygon points="796,642 1134,642 1134,648 1140,648 1140,1004 1134,1004 1134,1010 796,1010 796,1004 790,1004 790,648 796,648" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="790" y="648" width="6" height="356" fill="#00ff41"/>
-<text x="810" y="674" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">hub</text>
-<g class="led" data-node="hub"><rect class="lamp" x="1048" y="658" width="16" height="16" fill="#3a4a3a"/><rect x="1052" y="662" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="1072" y="672" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="874" y="657" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="881" y="673" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="810" y="698" font-size="20" fill="#7fa88a" text-anchor="start">git, identity, monitoring</text>
-<rect x="810" y="708" width="310" height="2" fill="#3d453d"/>
-<rect x="812" y="723" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="734" font-size="21" fill="#d8ffe0" text-anchor="start">Forgejo</text>
-<text x="900.8" y="734" font-size="19" fill="#7fa88a" text-anchor="start">git, infra as code</text>
-<rect x="812" y="745" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="756" font-size="21" fill="#d8ffe0" text-anchor="start">Pocket ID</text>
-<text x="917.6" y="756" font-size="19" fill="#7fa88a" text-anchor="start">passkeys, OIDC</text>
-<rect x="812" y="767" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="778" font-size="21" fill="#d8ffe0" text-anchor="start">Tinyauth</text>
-<text x="909.2" y="778" font-size="19" fill="#7fa88a" text-anchor="start">forward auth</text>
-<rect x="812" y="789" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="800" font-size="21" fill="#d8ffe0" text-anchor="start">Gatus</text>
-<text x="884.0" y="800" font-size="19" fill="#7fa88a" text-anchor="start">uptime checks</text>
-<rect x="812" y="811" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="822" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel</text>
-<text x="892.4" y="822" font-size="19" fill="#7fa88a" text-anchor="start">metrics hub</text>
-<rect x="812" y="833" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="844" font-size="21" fill="#d8ffe0" text-anchor="start">ntfy</text>
-<text x="875.6" y="844" font-size="19" fill="#7fa88a" text-anchor="start">push alerts</text>
-<rect x="812" y="855" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="866" font-size="21" fill="#d8ffe0" text-anchor="start">Homepage</text>
-<text x="909.2" y="866" font-size="19" fill="#7fa88a" text-anchor="start">dashboard</text>
-<rect x="812" y="877" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="888" font-size="21" fill="#d8ffe0" text-anchor="start">Renovate</text>
-<text x="909.2" y="888" font-size="19" fill="#7fa88a" text-anchor="start">daily update PRs</text>
-<rect x="812" y="899" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="910" font-size="21" fill="#d8ffe0" text-anchor="start">Ansible</text>
-<text x="900.8" y="910" font-size="19" fill="#7fa88a" text-anchor="start">config, patching</text>
-<rect x="812" y="921" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="932" font-size="21" fill="#d8ffe0" text-anchor="start">Basic Memory</text>
-<text x="942.8" y="932" font-size="19" fill="#7fa88a" text-anchor="start">my AI agents' notes</text>
-<rect x="812" y="943" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="954" font-size="21" fill="#d8ffe0" text-anchor="start">cloudflared</text>
-<text x="934.4" y="954" font-size="19" fill="#7fa88a" text-anchor="start">outbound tunnel</text>
-<rect x="812" y="965" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="976" font-size="21" fill="#d8ffe0" text-anchor="start">lab-status</text>
-<text x="926.0" y="976" font-size="19" fill="#7fa88a" text-anchor="start">feeds this map</text>
-<polygon points="431,839 769,839 769,845 775,845 775,971 769,971 769,977 431,977 431,971 425,971 425,845 431,845" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="425" y="845" width="6" height="126" fill="#00ff41"/>
-<text x="445" y="871" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">vault</text>
-<g class="led" data-node="vault"><rect class="lamp" x="683" y="855" width="16" height="16" fill="#3a4a3a"/><rect x="687" y="859" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="707" y="869" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="541" y="854" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="548" y="870" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="445" y="895" font-size="20" fill="#7fa88a" text-anchor="start">passwords</text>
-<rect x="445" y="905" width="310" height="2" fill="#3d453d"/>
-<rect x="447" y="920" width="8" height="8" fill="#00ff41"/>
-<text x="465" y="931" font-size="21" fill="#d8ffe0" text-anchor="start">Vaultwarden</text>
-<text x="569.4" y="931" font-size="19" fill="#7fa88a" text-anchor="start">password manager</text>
-<text x="469" y="953" font-size="19" fill="#7fa88a" text-anchor="start">tailnet only, no public name</text>
-<rect x="447" y="964" width="8" height="8" fill="#00ff41"/>
-<text x="465" y="975" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
-<text x="577.8" y="975" font-size="19" fill="#7fa88a" text-anchor="start">metrics</text>
-<polygon points="66,817 404,817 404,823 410,823 410,971 404,971 404,977 66,977 66,971 60,971 60,823 66,823" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="60" y="823" width="6" height="148" fill="#00ff41"/>
-<text x="80" y="849" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">ops</text>
-<g class="led" data-node="ops"><rect class="lamp" x="318" y="833" width="16" height="16" fill="#3a4a3a"/><rect x="322" y="837" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="342" y="847" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="144" y="832" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="151" y="848" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="80" y="873" font-size="20" fill="#7fa88a" text-anchor="start">API token vault</text>
-<rect x="80" y="883" width="310" height="2" fill="#3d453d"/>
-<rect x="82" y="898" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="909" font-size="21" fill="#d8ffe0" text-anchor="start">OpenBao</text>
-<text x="170.8" y="909" font-size="19" fill="#7fa88a" text-anchor="start">every API token</text>
-<text x="104" y="931" font-size="19" fill="#7fa88a" text-anchor="start">apps read with narrow AppRoles</text>
-<rect x="82" y="942" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="953" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
-<text x="212.8" y="953" font-size="19" fill="#7fa88a" text-anchor="start">metrics</text>
-<polygon points="796,1025 1134,1025 1134,1031 1140,1031 1140,1157 1134,1157 1134,1163 796,1163 796,1157 790,1157 790,1031 796,1031" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="790" y="1031" width="6" height="126" fill="#00ff41"/>
-<text x="810" y="1057" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">auto</text>
-<g class="led" data-node="auto"><rect class="lamp" x="1048" y="1041" width="16" height="16" fill="#3a4a3a"/><rect x="1052" y="1045" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="1072" y="1055" font-size="20" fill="#7fa88a">--</text></g>
-<rect x="890" y="1040" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="897" y="1056" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="810" y="1081" font-size="20" fill="#7fa88a" text-anchor="start">automation</text>
-<rect x="810" y="1091" width="310" height="2" fill="#3d453d"/>
-<rect x="812" y="1106" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="1117" font-size="21" fill="#d8ffe0" text-anchor="start">n8n</text>
-<text x="867.2" y="1117" font-size="19" fill="#7fa88a" text-anchor="start">one-button jobs</text>
-<rect x="812" y="1128" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="1139" font-size="21" fill="#d8ffe0" text-anchor="start">Forgejo runner</text>
-<text x="959.6" y="1139" font-size="19" fill="#7fa88a" text-anchor="start">Actions, deploys</text>
-<rect x="812" y="1150" width="8" height="8" fill="#00ff41"/>
-<text x="830" y="1161" font-size="21" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
-<text x="942.8" y="1161" font-size="19" fill="#7fa88a" text-anchor="start">metrics</text>
-<polygon points="66,992 769,992 769,998 775,998 775,1178 769,1178 769,1184 66,1184 66,1178 60,1178 60,998 66,998" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="80" y="1026" font-size="24" fill="#c8ffd4" text-anchor="start">https://&lt;service&gt;.buenaobra.net</text>
-<rect x="82" y="1047" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="1058" font-size="20" fill="#d8ffe0" text-anchor="start">every name -&gt; proxy -&gt; service, one wildcard cert</text>
-<rect x="82" y="1069" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="1080" font-size="20" fill="#d8ffe0" text-anchor="start">admin pages sit behind Pocket ID single sign-on</text>
-<rect x="82" y="1091" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="1102" font-size="20" fill="#d8ffe0" text-anchor="start">nothing is port-forwarded; names work at home</text>
-<text x="104" y="1124" font-size="19" fill="#7fa88a" text-anchor="start">or over Tailscale</text>
-<rect x="82" y="1135" width="8" height="8" fill="#00ff41"/>
-<text x="100" y="1146" font-size="20" fill="#d8ffe0" text-anchor="start">public: this site, plus one tunnelled service</text>
-<text x="104" y="1168" font-size="19" fill="#7fa88a" text-anchor="start">behind Cloudflare Access</text>
-<polygon points="1186,560 1754,560 1754,566 1760,566 1760,894 1754,894 1754,900 1186,900 1186,894 1180,894 1180,566 1186,566" fill="#171a17" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 6"/>
-<text x="1200" y="596" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">DESKTOP</text>
-<text x="1360" y="594" font-size="24" fill="#d8ffe0" text-anchor="start">Windows 11 Pro</text>
-<g class="led" data-node="desktop"><rect class="lamp" x="1648" y="580" width="16" height="16" fill="#3a4a3a"/><rect x="1652" y="584" width="4" height="4" fill="#fff" opacity=".35"/><text class="word" x="1672" y="594" font-size="20" fill="#7fa88a">--</text></g>
-<text x="1200" y="622" font-size="20" fill="#7fa88a" text-anchor="start">daily driver · the media library lives here</text>
-<polyline points="1470,520 1470,560" fill="none" stroke="#00ff41" stroke-width="4"/>
-<polygon points="1206,642 1456,642 1456,648 1462,648 1462,786 1456,786 1456,792 1206,792 1206,786 1200,786 1200,648 1206,648" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="1200" y="648" width="6" height="138" fill="#00ff41"/>
-<text x="1220" y="674" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">media</text>
-<text x="1220" y="698" font-size="20" fill="#7fa88a" text-anchor="start">native Windows apps</text>
-<rect x="1220" y="708" width="222" height="2" fill="#3d453d"/>
-<rect x="1222" y="723" width="8" height="8" fill="#00ff41"/>
-<text x="1240" y="734" font-size="21" fill="#d8ffe0" text-anchor="start">Jellyfin</text>
-<text x="1319.2" y="734" font-size="19" fill="#7fa88a" text-anchor="start">movies, TV</text>
-<rect x="1222" y="745" width="8" height="8" fill="#00ff41"/>
-<text x="1240" y="756" font-size="21" fill="#d8ffe0" text-anchor="start">Navidrome</text>
-<text x="1327.6" y="756" font-size="19" fill="#7fa88a" text-anchor="start">music</text>
-<rect x="1222" y="767" width="8" height="8" fill="#00ff41"/>
-<text x="1240" y="778" font-size="21" fill="#d8ffe0" text-anchor="start">qBittorrent</text>
-<text x="1344.4" y="778" font-size="19" fill="#7fa88a" text-anchor="start">downloads</text>
-<polygon points="1484,642 1734,642 1734,648 1740,648 1740,786 1734,786 1734,792 1484,792 1484,786 1478,786 1478,648 1484,648" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="1478" y="648" width="6" height="138" fill="#00ff41"/>
-<text x="1498" y="674" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">WSL2</text>
-<text x="1498" y="698" font-size="20" fill="#7fa88a" text-anchor="start">Ubuntu + Docker</text>
-<rect x="1498" y="708" width="222" height="2" fill="#3d453d"/>
-<rect x="1500" y="723" width="8" height="8" fill="#00ff41"/>
-<text x="1518" y="734" font-size="21" fill="#d8ffe0" text-anchor="start">ChoreCast</text>
-<text x="1605.6" y="734" font-size="19" fill="#7fa88a" text-anchor="start">Android builds</text>
-<rect x="1500" y="745" width="8" height="8" fill="#00ff41"/>
-<text x="1518" y="756" font-size="21" fill="#d8ffe0" text-anchor="start">Piper</text>
-<text x="1572.0" y="756" font-size="19" fill="#7fa88a" text-anchor="start">text-to-speech</text>
-<rect x="1500" y="767" width="8" height="8" fill="#00ff41"/>
-<text x="1518" y="778" font-size="21" fill="#d8ffe0" text-anchor="start">dev tools</text>
-<text x="1605.6" y="778" font-size="19" fill="#7fa88a" text-anchor="start">git, python</text>
-<polygon points="1206,806 1734,806 1734,812 1740,812 1740,878 1734,878 1734,884 1206,884 1206,878 1200,878 1200,812 1206,812" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<rect x="1200" y="812" width="6" height="66" fill="#00ff41"/>
-<text x="1220" y="838" font-size="16" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">workstation</text>
-<rect x="1412" y="821" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="1419" y="837" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<text x="1220" y="862" font-size="20" fill="#7fa88a" text-anchor="start">Claude Code · Codex · Gemini CLI · agentwatch</text>
-<rect x="1220" y="872" width="500" height="2" fill="#3d453d"/>
-<polygon points="1186,920 1754,920 1754,926 1760,926 1760,1194 1754,1194 1754,1200 1186,1200 1186,1194 1180,1194 1180,926 1186,926" fill="#171a17" stroke="#5ad1ff" stroke-width="2" stroke-dasharray="4 6"/>
-<text x="1200" y="956" font-size="18" fill="#5ad1ff" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">CLIENTS</text>
-<text x="1360" y="954" font-size="20" fill="#7fa88a" text-anchor="start">LAN at home, Tailscale away</text>
-<polyline points="1740,520 1778,520 1778,1040 1760,1040" fill="none" stroke="#5ad1ff" stroke-width="4" stroke-dasharray="4 6"/>
-<text x="1740" y="550" font-size="20" fill="#5ad1ff" text-anchor="end">Wi-Fi</text>
-<polygon points="1206,976 1734,976 1734,982 1740,982 1740,1010 1734,1010 1734,1016 1206,1016 1206,1010 1200,1010 1200,982 1206,982" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="1216" y="1004" font-size="22" fill="#d8ffe0" text-anchor="start">TV</text>
-<text x="1400" y="1004" font-size="20" fill="#7fa88a" text-anchor="start">Jellyfin, music</text>
-<rect x="1640" y="986" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="1647" y="1002" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<polygon points="1206,1028 1734,1028 1734,1034 1740,1034 1740,1062 1734,1062 1734,1068 1206,1068 1206,1062 1200,1062 1200,1034 1206,1034" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="1216" y="1056" font-size="22" fill="#d8ffe0" text-anchor="start">phones, tablet</text>
-<text x="1400" y="1056" font-size="20" fill="#7fa88a" text-anchor="start">Jellyfin, music, browser</text>
-<rect x="1640" y="1038" width="64.4" height="22" fill="none" stroke="#5ad1ff" stroke-width="2"/>
-<text x="1647" y="1054" font-size="18" fill="#5ad1ff" text-anchor="start">tailnet</text>
-<polygon points="1206,1080 1734,1080 1734,1086 1740,1086 1740,1114 1734,1114 1734,1120 1206,1120 1206,1114 1200,1114 1200,1086 1206,1086" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="1216" y="1108" font-size="22" fill="#d8ffe0" text-anchor="start">browsers</text>
-<text x="1400" y="1108" font-size="20" fill="#7fa88a" text-anchor="start">dashboard start page</text>
-<polygon points="46,1230 1154,1230 1154,1236 1160,1236 1160,1394 1154,1394 1154,1400 46,1400 46,1394 40,1394 40,1236 46,1236" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
-<text x="60" y="1266" font-size="14" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">HOW A REQUEST GETS IN</text>
-<polygon points="66,1286 212,1286 212,1292 218,1292 218,1344 212,1344 212,1350 66,1350 66,1344 60,1344 60,1292 66,1292" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="139.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">browser</text>
-<text x="139.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">https://&lt;svc&gt;</text>
-<rect x="222" y="1316" width="12" height="4" fill="#00ff41"/>
-<polygon points="234,1310 240,1310 240,1314 244,1314 244,1322 240,1322 240,1326 234,1326" fill="#00ff41"/>
-<polygon points="250,1286 396,1286 396,1292 402,1292 402,1344 396,1344 396,1350 250,1350 250,1344 244,1344 244,1292 250,1292" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="323.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">AdGuard</text>
-<text x="323.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">name -&gt; proxy</text>
-<rect x="406" y="1316" width="12" height="4" fill="#00ff41"/>
-<polygon points="418,1310 424,1310 424,1314 428,1314 428,1322 424,1322 424,1326 418,1326" fill="#00ff41"/>
-<polygon points="434,1286 580,1286 580,1292 586,1292 586,1344 580,1344 580,1350 434,1350 434,1344 428,1344 428,1292 434,1292" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="507.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">Traefik</text>
-<text x="507.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">TLS, routing</text>
-<rect x="590" y="1316" width="12" height="4" fill="#00ff41"/>
-<polygon points="602,1310 608,1310 608,1314 612,1314 612,1322 608,1322 608,1326 602,1326" fill="#00ff41"/>
-<polygon points="618,1286 764,1286 764,1292 770,1292 770,1344 764,1344 764,1350 618,1350 618,1344 612,1344 612,1292 618,1292" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
-<text x="691.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">Tinyauth</text>
-<text x="691.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">signed in?</text>
-<rect x="774" y="1316" width="12" height="4" fill="#00ff41"/>
-<polygon points="786,1310 792,1310 792,1314 796,1314 796,1322 792,1322 792,1326 786,1326" fill="#00ff41"/>
-<polygon points="802,1286 948,1286 948,1292 954,1292 954,1344 948,1344 948,1350 802,1350 802,1344 796,1344 796,1292 802,1292" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
-<text x="875.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">Pocket ID</text>
-<text x="875.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">passkey</text>
-<rect x="958" y="1316" width="12" height="4" fill="#00ff41"/>
-<polygon points="970,1310 976,1310 976,1314 980,1314 980,1322 976,1322 976,1326 970,1326" fill="#00ff41"/>
-<polygon points="986,1286 1132,1286 1132,1292 1138,1292 1138,1344 1132,1344 1132,1350 986,1350 986,1344 980,1344 980,1292 986,1292" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
-<text x="1059.0" y="1314" font-size="22" fill="#00ff41" text-anchor="middle">service</text>
-<text x="1059.0" y="1338" font-size="18" fill="#7fa88a" text-anchor="middle">the app</text>
-<text x="60" y="1380" font-size="19" fill="#7fa88a" text-anchor="start">Away from home the first hop is Tailscale. Apps with their own OIDC sign in with Pocket ID directly.</text>
-<polygon points="1186,1230 1754,1230 1754,1236 1760,1236 1760,1394 1754,1394 1754,1400 1186,1400 1186,1394 1180,1394 1180,1236 1186,1236" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
-<text x="1200" y="1266" font-size="14" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'VT323', monospace">KEEPING IT RUNNING</text>
-<rect x="1202" y="1283" width="8" height="8" fill="#00ff41"/>
-<text x="1220" y="1294" font-size="20" fill="#d8ffe0" text-anchor="start">Ansible + unattended-upgrades</text>
-<text x="1464.0" y="1294" font-size="19" fill="#7fa88a" text-anchor="start">patching</text>
-<rect x="1202" y="1305" width="8" height="8" fill="#00ff41"/>
-<text x="1220" y="1316" font-size="20" fill="#d8ffe0" text-anchor="start">Renovate</text>
-<text x="1296.0" y="1316" font-size="19" fill="#7fa88a" text-anchor="start">daily PRs, patches auto-merge</text>
-<rect x="1202" y="1327" width="8" height="8" fill="#00ff41"/>
-<text x="1220" y="1338" font-size="20" fill="#d8ffe0" text-anchor="start">Gatus, Beszel, ntfy</text>
-<text x="1384.0" y="1338" font-size="19" fill="#7fa88a" text-anchor="start">checks, metrics, alerts</text>
-<rect x="1202" y="1349" width="8" height="8" fill="#00ff41"/>
-<text x="1220" y="1360" font-size="20" fill="#d8ffe0" text-anchor="start">Healthchecks.io</text>
-<text x="1352.0" y="1360" font-size="19" fill="#7fa88a" text-anchor="start">off-site heartbeat</text>
-<rect x="1202" y="1371" width="8" height="8" fill="#00ff41"/>
-<text x="1220" y="1382" font-size="20" fill="#d8ffe0" text-anchor="start">n8n</text>
-<text x="1256.0" y="1382" font-size="19" fill="#7fa88a" text-anchor="start">no-model upkeep jobs</text>
-<rect width="1800" height="1420" fill="url(#scan)" pointer-events="none"/>
+<path d="M100 295 h-18 v-18 h-12 v-30 h18 v-18 h30 v-18 h48 v18 h30 v-12 h42 v18 h18 v30 h12 v30 z" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="144" y="268" font-size="12" fill="#d8ffe0" text-anchor="middle" font-family="'Press Start 2P', 'JetBrains Mono', monospace">INTERNET</text>
+<text x="144" y="330" font-size="22" fill="#7fa88a" text-anchor="middle">ISP fiber</text>
+<polygon points="276,190 924,190 924,196 930,196 930,484 924,484 924,490 276,490 276,484 270,484 270,196 276,196" fill="#1e241e" stroke="#ffb347" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="292" y="230" font-size="18" fill="#ffb347" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">CLOUDFLARE</text>
+<text x="492" y="228" font-size="22" fill="#7fa88a" text-anchor="start">DNS, registrar, edge</text>
+<text x="292" y="268" font-size="22" fill="#d8ffe0" text-anchor="start">Pages: this site + its live status API</text>
+<text x="292" y="299" font-size="22" fill="#d8ffe0" text-anchor="start">Email Routing -&gt; my inbox</text>
+<text x="292" y="330" font-size="22" fill="#d8ffe0" text-anchor="start">Tunnel + Access: one private service,</text>
+<text x="316" y="361" font-size="22" fill="#7fa88a" text-anchor="start">outbound only, sign-in required</text>
+<text x="292" y="392" font-size="22" fill="#d8ffe0" text-anchor="start">*.buenaobra.net -&gt; proxy, tailnet only</text>
+<text x="292" y="423" font-size="22" fill="#d8ffe0" text-anchor="start">Let's Encrypt DNS-01, one wildcard cert</text>
+<text x="292" y="472" font-size="20" fill="#7fa88a" text-anchor="start">no open ports at home · DNSSEC · DMARC</text>
+<polygon points="956,190 1754,190 1754,196 1760,196 1760,484 1754,484 1754,490 956,490 956,484 950,484 950,196 956,196" fill="#1e241e" stroke="#5ad1ff" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="972" y="230" font-size="18" fill="#5ad1ff" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">TAILSCALE</text>
+<text x="1154" y="228" font-size="22" fill="#7fa88a" text-anchor="start">WireGuard mesh</text>
+<text x="972" y="268" font-size="22" fill="#d8ffe0" text-anchor="start">Servers tagged, my devices join</text>
+<text x="972" y="299" font-size="22" fill="#d8ffe0" text-anchor="start">Least-privilege grants, tested on every save</text>
+<text x="972" y="330" font-size="22" fill="#d8ffe0" text-anchor="start">Away from home: same names work</text>
+<text x="972" y="361" font-size="22" fill="#d8ffe0" text-anchor="start">Vaultwarden is reachable only here</text>
+<polygon points="110,530 718,530 718,536 724,536 724,608 718,608 718,614 110,614 110,608 104,608 104,536 110,536" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
+<text x="126" y="566" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">ISP ROUTER</text>
+<text x="126" y="598" font-size="22" fill="#7fa88a" text-anchor="start">gateway, DHCP reservations, one flat LAN</text>
+<polyline points="144,340 144,530" fill="none" stroke="#00ff41" stroke-width="4"/>
+<polyline points="60,660 1740,660" fill="none" stroke="#00ff41" stroke-width="4"/>
+<polyline points="404,614 404,660" fill="none" stroke="#00ff41" stroke-width="4"/>
+<text x="1740" y="646" font-size="22" fill="#7dff9e" text-anchor="end">home LAN · 1 Gbps</text>
+<polygon points="46,700 1134,700 1134,706 1140,706 1140,1832 1134,1832 1134,1838 46,1838 46,1832 40,1832 40,706 46,706" fill="#171a17" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 6"/>
+<polygon points="66,796 574,796 574,802 580,802 580,988 574,988 574,994 66,994 66,988 60,988 60,802 66,802" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="60" y="802" width="6" height="186" fill="#00ff41"/>
+<text x="82" y="834" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">dns</text>
+<g class="led" data-node="dns"><rect class="lamp" x="468" y="817" width="18" height="18" fill="#3a4a3a"/><rect x="472" y="821" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="496" y="834" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="154.0" y="815" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="162.0" y="833" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="82" y="866" font-size="22" fill="#7fa88a" text-anchor="start">name resolution</text>
+<rect x="82" y="878" width="476" height="2" fill="#3d453d"/>
+<rect x="84" y="899" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="912" font-size="24" fill="#d8ffe0" text-anchor="start">AdGuard Home</text>
+<text x="288.79999999999995" y="912" font-size="20" fill="#7fa88a" text-anchor="start">DNS, ad blocking</text>
+<text x="106" y="944" font-size="20" fill="#7fa88a" text-anchor="start">*.buenaobra.net -&gt; proxy</text>
+<rect x="84" y="959" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="972" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
+<text x="288.79999999999995" y="972" font-size="20" fill="#7fa88a" text-anchor="start">metrics</text>
+<polygon points="66,1014 574,1014 574,1020 580,1020 580,1234 574,1234 574,1240 66,1240 66,1234 60,1234 60,1020 66,1020" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="60" y="1020" width="6" height="214" fill="#00ff41"/>
+<text x="82" y="1052" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">caddy</text>
+<g class="led" data-node="proxy"><rect class="lamp" x="468" y="1035" width="18" height="18" fill="#3a4a3a"/><rect x="472" y="1039" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="496" y="1052" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="190.0" y="1033" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="198.0" y="1051" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="82" y="1084" font-size="22" fill="#7fa88a" text-anchor="start">the front door (Traefik)</text>
+<rect x="82" y="1096" width="476" height="2" fill="#3d453d"/>
+<rect x="84" y="1117" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1130" font-size="24" fill="#d8ffe0" text-anchor="start">Traefik</text>
+<text x="216.8" y="1130" font-size="20" fill="#7fa88a" text-anchor="start">reverse proxy, HTTPS</text>
+<text x="106" y="1162" font-size="20" fill="#7fa88a" text-anchor="start">wildcard cert, Let's Encrypt DNS-01</text>
+<text x="106" y="1190" font-size="20" fill="#7fa88a" text-anchor="start">forward auth -&gt; Tinyauth</text>
+<rect x="84" y="1205" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1218" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
+<text x="288.79999999999995" y="1218" font-size="20" fill="#7fa88a" text-anchor="start">metrics</text>
+<polygon points="66,1260 574,1260 574,1266 580,1266 580,1452 574,1452 574,1458 66,1458 66,1452 60,1452 60,1266 66,1266" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="60" y="1266" width="6" height="186" fill="#00ff41"/>
+<text x="82" y="1298" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">vault</text>
+<g class="led" data-node="vault"><rect class="lamp" x="468" y="1281" width="18" height="18" fill="#3a4a3a"/><rect x="472" y="1285" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="496" y="1298" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="190.0" y="1279" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="198.0" y="1297" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="82" y="1330" font-size="22" fill="#7fa88a" text-anchor="start">passwords</text>
+<rect x="82" y="1342" width="476" height="2" fill="#3d453d"/>
+<rect x="84" y="1363" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1376" font-size="24" fill="#d8ffe0" text-anchor="start">Vaultwarden</text>
+<text x="274.4" y="1376" font-size="20" fill="#7fa88a" text-anchor="start">password manager</text>
+<text x="106" y="1408" font-size="20" fill="#7fa88a" text-anchor="start">tailnet only, no public name</text>
+<rect x="84" y="1423" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1436" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
+<text x="288.79999999999995" y="1436" font-size="20" fill="#7fa88a" text-anchor="start">metrics</text>
+<polygon points="606,796 1114,796 1114,802 1120,802 1120,1280 1114,1280 1114,1286 606,1286 606,1280 600,1280 600,802 606,802" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="600" y="802" width="6" height="478" fill="#00ff41"/>
+<text x="622" y="834" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">hub</text>
+<g class="led" data-node="hub"><rect class="lamp" x="1008" y="817" width="18" height="18" fill="#3a4a3a"/><rect x="1012" y="821" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="1036" y="834" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="694.0" y="815" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="702.0" y="833" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="622" y="866" font-size="22" fill="#7fa88a" text-anchor="start">git, identity, monitoring</text>
+<rect x="622" y="878" width="476" height="2" fill="#3d453d"/>
+<rect x="624" y="899" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="912" font-size="24" fill="#d8ffe0" text-anchor="start">Forgejo</text>
+<text x="756.8" y="912" font-size="20" fill="#7fa88a" text-anchor="start">git, infra as code</text>
+<rect x="624" y="931" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="944" font-size="24" fill="#d8ffe0" text-anchor="start">Pocket ID</text>
+<text x="785.6" y="944" font-size="20" fill="#7fa88a" text-anchor="start">passkeys, OIDC</text>
+<rect x="624" y="963" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="976" font-size="24" fill="#d8ffe0" text-anchor="start">Tinyauth</text>
+<text x="771.2" y="976" font-size="20" fill="#7fa88a" text-anchor="start">forward auth</text>
+<rect x="624" y="995" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1008" font-size="24" fill="#d8ffe0" text-anchor="start">Gatus</text>
+<text x="728.0" y="1008" font-size="20" fill="#7fa88a" text-anchor="start">uptime checks</text>
+<rect x="624" y="1027" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1040" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel</text>
+<text x="742.4" y="1040" font-size="20" fill="#7fa88a" text-anchor="start">metrics hub</text>
+<rect x="624" y="1059" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1072" font-size="24" fill="#d8ffe0" text-anchor="start">ntfy</text>
+<text x="713.6" y="1072" font-size="20" fill="#7fa88a" text-anchor="start">push alerts</text>
+<rect x="624" y="1091" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1104" font-size="24" fill="#d8ffe0" text-anchor="start">Homepage</text>
+<text x="771.2" y="1104" font-size="20" fill="#7fa88a" text-anchor="start">dashboard</text>
+<rect x="624" y="1123" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1136" font-size="24" fill="#d8ffe0" text-anchor="start">Renovate</text>
+<text x="771.2" y="1136" font-size="20" fill="#7fa88a" text-anchor="start">daily update PRs</text>
+<rect x="624" y="1155" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1168" font-size="24" fill="#d8ffe0" text-anchor="start">Ansible</text>
+<text x="756.8" y="1168" font-size="20" fill="#7fa88a" text-anchor="start">config, patching</text>
+<rect x="624" y="1187" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1200" font-size="24" fill="#d8ffe0" text-anchor="start">Basic Memory</text>
+<text x="828.8" y="1200" font-size="20" fill="#7fa88a" text-anchor="start">my AI agents' notes</text>
+<rect x="624" y="1219" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1232" font-size="24" fill="#d8ffe0" text-anchor="start">cloudflared</text>
+<text x="814.4" y="1232" font-size="20" fill="#7fa88a" text-anchor="start">outbound tunnel</text>
+<rect x="624" y="1251" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1264" font-size="24" fill="#d8ffe0" text-anchor="start">lab-status</text>
+<text x="800.0" y="1264" font-size="20" fill="#7fa88a" text-anchor="start">feeds this map</text>
+<polygon points="606,1306 1114,1306 1114,1312 1120,1312 1120,1502 1114,1502 1114,1508 606,1508 606,1502 600,1502 600,1312 606,1312" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="600" y="1312" width="6" height="190" fill="#00ff41"/>
+<text x="622" y="1344" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">auto</text>
+<g class="led" data-node="auto"><rect class="lamp" x="1008" y="1327" width="18" height="18" fill="#3a4a3a"/><rect x="1012" y="1331" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="1036" y="1344" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="712.0" y="1325" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="720.0" y="1343" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="622" y="1376" font-size="22" fill="#7fa88a" text-anchor="start">automation</text>
+<rect x="622" y="1388" width="476" height="2" fill="#3d453d"/>
+<rect x="624" y="1409" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1422" font-size="24" fill="#d8ffe0" text-anchor="start">n8n</text>
+<text x="699.2" y="1422" font-size="20" fill="#7fa88a" text-anchor="start">one-button jobs</text>
+<rect x="624" y="1441" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1454" font-size="24" fill="#d8ffe0" text-anchor="start">Forgejo runner</text>
+<text x="857.6" y="1454" font-size="20" fill="#7fa88a" text-anchor="start">Actions, deploys</text>
+<rect x="624" y="1473" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1486" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
+<text x="828.8" y="1486" font-size="20" fill="#7fa88a" text-anchor="start">metrics</text>
+<polygon points="606,1528 1114,1528 1114,1534 1120,1534 1120,1720 1114,1720 1114,1726 606,1726 606,1720 600,1720 600,1534 606,1534" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="600" y="1534" width="6" height="186" fill="#00ff41"/>
+<text x="622" y="1566" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">ops</text>
+<g class="led" data-node="ops"><rect class="lamp" x="1008" y="1549" width="18" height="18" fill="#3a4a3a"/><rect x="1012" y="1553" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="1036" y="1566" font-size="22" fill="#7fa88a">--</text></g>
+<rect x="694.0" y="1547" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="702.0" y="1565" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="622" y="1598" font-size="22" fill="#7fa88a" text-anchor="start">API token vault</text>
+<rect x="622" y="1610" width="476" height="2" fill="#3d453d"/>
+<rect x="624" y="1631" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1644" font-size="24" fill="#d8ffe0" text-anchor="start">OpenBao</text>
+<text x="756.8" y="1644" font-size="20" fill="#7fa88a" text-anchor="start">every API token</text>
+<text x="646" y="1676" font-size="20" fill="#7fa88a" text-anchor="start">apps read with narrow AppRoles</text>
+<rect x="624" y="1691" width="10" height="10" fill="#00ff41"/>
+<text x="642" y="1704" font-size="24" fill="#d8ffe0" text-anchor="start">Beszel agent</text>
+<text x="828.8" y="1704" font-size="20" fill="#7fa88a" text-anchor="start">metrics</text>
+<polygon points="66,1478 574,1478 574,1484 580,1484 580,1812 574,1812 574,1818 66,1818 66,1812 60,1812 60,1484 66,1484" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="82" y="1520" font-size="22" fill="#c8ffd4" text-anchor="start">https://&lt;service&gt;.buenaobra.net</text>
+<rect x="84" y="1547" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1560" font-size="22" fill="#d8ffe0" text-anchor="start">every name -&gt; proxy -&gt; service,</text>
+<text x="102" y="1588" font-size="22" fill="#d8ffe0" text-anchor="start">one wildcard cert</text>
+<rect x="84" y="1605" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1618" font-size="22" fill="#d8ffe0" text-anchor="start">admin pages sit behind Pocket ID</text>
+<text x="102" y="1646" font-size="22" fill="#d8ffe0" text-anchor="start">single sign-on</text>
+<rect x="84" y="1663" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1676" font-size="22" fill="#d8ffe0" text-anchor="start">nothing is port-forwarded; names</text>
+<text x="102" y="1704" font-size="22" fill="#d8ffe0" text-anchor="start">work at home or over Tailscale</text>
+<rect x="84" y="1721" width="10" height="10" fill="#00ff41"/>
+<text x="102" y="1734" font-size="22" fill="#d8ffe0" text-anchor="start">public: this site, plus one</text>
+<text x="102" y="1762" font-size="22" fill="#d8ffe0" text-anchor="start">tunnelled service behind</text>
+<text x="102" y="1790" font-size="22" fill="#d8ffe0" text-anchor="start">Cloudflare Access</text>
+<text x="62" y="742" font-size="22" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">PVE</text>
+<text x="152" y="740" font-size="28" fill="#d8ffe0" text-anchor="start">Proxmox VE</text>
+<text x="62" y="774" font-size="22" fill="#7fa88a" text-anchor="start">a VM per role · Docker Compose inside · all of it in git</text>
+<polyline points="600,660 600,700" fill="none" stroke="#00ff41" stroke-width="4"/>
+<polygon points="1166,700 1754,700 1754,706 1760,706 1760,1382 1754,1382 1754,1388 1166,1388 1166,1382 1160,1382 1160,706 1166,706" fill="#171a17" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="1182" y="742" font-size="22" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">DESKTOP</text>
+<text x="1360" y="740" font-size="28" fill="#d8ffe0" text-anchor="start">Windows 11 Pro</text>
+<g class="led" data-node="desktop"><rect class="lamp" x="1640" y="723" width="18" height="18" fill="#3a4a3a"/><rect x="1644" y="727" width="5" height="5" fill="#fff" opacity=".35"/><text class="word" x="1668" y="740" font-size="22" fill="#7fa88a">--</text></g>
+<text x="1182" y="774" font-size="22" fill="#7fa88a" text-anchor="start">daily driver · the media library lives here</text>
+<polyline points="1460,660 1460,700" fill="none" stroke="#00ff41" stroke-width="4"/>
+<polygon points="1186,796 1734,796 1734,802 1740,802 1740,992 1734,992 1734,998 1186,998 1186,992 1180,992 1180,802 1186,802" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="1180" y="802" width="6" height="190" fill="#00ff41"/>
+<text x="1202" y="834" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">media</text>
+<text x="1202" y="866" font-size="22" fill="#7fa88a" text-anchor="start">native Windows apps</text>
+<rect x="1202" y="878" width="516" height="2" fill="#3d453d"/>
+<rect x="1204" y="899" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="912" font-size="24" fill="#d8ffe0" text-anchor="start">Jellyfin</text>
+<text x="1351.2" y="912" font-size="20" fill="#7fa88a" text-anchor="start">movies, TV</text>
+<rect x="1204" y="931" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="944" font-size="24" fill="#d8ffe0" text-anchor="start">Navidrome</text>
+<text x="1365.6" y="944" font-size="20" fill="#7fa88a" text-anchor="start">music</text>
+<rect x="1204" y="963" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="976" font-size="24" fill="#d8ffe0" text-anchor="start">qBittorrent</text>
+<text x="1394.4" y="976" font-size="20" fill="#7fa88a" text-anchor="start">downloads</text>
+<polygon points="1186,1014 1734,1014 1734,1020 1740,1020 1740,1210 1734,1210 1734,1216 1186,1216 1186,1210 1180,1210 1180,1020 1186,1020" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="1180" y="1020" width="6" height="190" fill="#00ff41"/>
+<text x="1202" y="1052" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">WSL2</text>
+<text x="1202" y="1084" font-size="22" fill="#7fa88a" text-anchor="start">Ubuntu + Docker</text>
+<rect x="1202" y="1096" width="516" height="2" fill="#3d453d"/>
+<rect x="1204" y="1117" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="1130" font-size="24" fill="#d8ffe0" text-anchor="start">ChoreCast</text>
+<text x="1365.6" y="1130" font-size="20" fill="#7fa88a" text-anchor="start">Android builds</text>
+<rect x="1204" y="1149" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="1162" font-size="24" fill="#d8ffe0" text-anchor="start">Piper</text>
+<text x="1308.0" y="1162" font-size="20" fill="#7fa88a" text-anchor="start">text-to-speech</text>
+<rect x="1204" y="1181" width="10" height="10" fill="#00ff41"/>
+<text x="1222" y="1194" font-size="24" fill="#d8ffe0" text-anchor="start">dev tools</text>
+<text x="1365.6" y="1194" font-size="20" fill="#7fa88a" text-anchor="start">git, python</text>
+<polygon points="1186,1232 1734,1232 1734,1238 1740,1238 1740,1362 1734,1362 1734,1368 1186,1368 1186,1362 1180,1362 1180,1238 1186,1238" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<rect x="1180" y="1238" width="6" height="124" fill="#00ff41"/>
+<text x="1202" y="1270" font-size="18" fill="#00ff41" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">workstation</text>
+<rect x="1418.0" y="1251" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="1426.0" y="1269" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<text x="1202" y="1302" font-size="22" fill="#7fa88a" text-anchor="start">Claude Code · Codex · Gemini CLI ·</text>
+<text x="1202" y="1332" font-size="22" fill="#7fa88a" text-anchor="start">agentwatch</text>
+<rect x="1202" y="1344" width="516" height="2" fill="#3d453d"/>
+<polygon points="1166,1412 1754,1412 1754,1418 1760,1418 1760,1710 1754,1710 1754,1716 1166,1716 1166,1710 1160,1710 1160,1418 1166,1418" fill="#171a17" stroke="#5ad1ff" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="1182" y="1454" font-size="22" fill="#5ad1ff" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">CLIENTS</text>
+<text x="1360" y="1452" font-size="22" fill="#7fa88a" text-anchor="start">LAN at home, Tailscale away</text>
+<polyline points="1740,660 1780,660 1780,1452 1760,1452" fill="none" stroke="#5ad1ff" stroke-width="4" stroke-dasharray="4 6"/>
+<text x="1740" y="692" font-size="22" fill="#5ad1ff" text-anchor="end">Wi-Fi</text>
+<polygon points="1186,1478 1734,1478 1734,1484 1740,1484 1740,1538 1734,1538 1734,1544 1186,1544 1186,1538 1180,1538 1180,1484 1186,1484" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="1198" y="1506" font-size="24" fill="#d8ffe0" text-anchor="start">TV</text>
+<text x="1198" y="1534" font-size="20" fill="#7fa88a" text-anchor="start">Jellyfin, music</text>
+<rect x="1628" y="1490" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="1636" y="1508" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<polygon points="1186,1556 1734,1556 1734,1562 1740,1562 1740,1616 1734,1616 1734,1622 1186,1622 1186,1616 1180,1616 1180,1562 1186,1562" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="1198" y="1584" font-size="24" fill="#d8ffe0" text-anchor="start">phones, tablet</text>
+<text x="1198" y="1612" font-size="20" fill="#7fa88a" text-anchor="start">Jellyfin, music, browser</text>
+<rect x="1628" y="1568" width="100.0" height="26" fill="none" stroke="#5ad1ff" stroke-width="2"/>
+<text x="1636" y="1586" font-size="20" fill="#5ad1ff" text-anchor="start">tailnet</text>
+<polygon points="1186,1634 1734,1634 1734,1640 1740,1640 1740,1694 1734,1694 1734,1700 1186,1700 1186,1694 1180,1694 1180,1640 1186,1640" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="1198" y="1662" font-size="24" fill="#d8ffe0" text-anchor="start">browsers</text>
+<text x="1198" y="1690" font-size="20" fill="#7fa88a" text-anchor="start">dashboard start page</text>
+<polygon points="1166,1740 1754,1740 1754,1746 1760,1746 1760,1930 1754,1930 1754,1936 1166,1936 1166,1930 1160,1930 1160,1746 1166,1746" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
+<text x="1182" y="1780" font-size="18" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">LEGEND</text>
+<polyline points="1182,1816 1242,1816" fill="none" stroke="#00ff41" stroke-width="4"/>
+<text x="1256" y="1823" font-size="20" fill="#d8ffe0" text-anchor="start">Ethernet, 1 Gbps</text>
+<polyline points="1182,1852 1242,1852" fill="none" stroke="#5ad1ff" stroke-width="4" stroke-dasharray="4 6"/>
+<text x="1256" y="1859" font-size="20" fill="#d8ffe0" text-anchor="start">Tailscale, encrypted</text>
+<rect x="1520" y="1806" width="18" height="18" fill="#00ff41"/>
+<text x="1548" y="1822" font-size="20" fill="#00ff41" text-anchor="start">UP</text>
+<text x="1608" y="1822" font-size="20" fill="#d8ffe0" text-anchor="start">running</text>
+<rect x="1520" y="1840" width="18" height="18" fill="#ffd23f"/>
+<text x="1548" y="1856" font-size="20" fill="#ffd23f" text-anchor="start">WARN</text>
+<text x="1608" y="1856" font-size="20" fill="#d8ffe0" text-anchor="start">partly up</text>
+<rect x="1520" y="1874" width="18" height="18" fill="#ff4d4d"/>
+<text x="1548" y="1890" font-size="20" fill="#ff4d4d" text-anchor="start">DOWN</text>
+<text x="1608" y="1890" font-size="20" fill="#d8ffe0" text-anchor="start">down</text>
+<text x="1182" y="1918" font-size="20" fill="#7fa88a" text-anchor="start">lights show only while the feed is live</text>
+<polygon points="46,1966 1134,1966 1134,1972 1140,1972 1140,2176 1134,2176 1134,2182 46,2182 46,2176 40,2176 40,1972 46,1972" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
+<text x="62" y="2008" font-size="18" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">HOW A REQUEST GETS IN</text>
+<polygon points="68,2028 212,2028 212,2034 218,2034 218,2096 212,2096 212,2102 68,2102 68,2096 62,2096 62,2034 68,2034" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="140.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">browser</text>
+<text x="140.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">https://&lt;svc&gt;</text>
+<rect x="221" y="2063" width="12" height="4" fill="#00ff41"/>
+<polygon points="233,2057 238,2057 238,2061 241,2061 241,2069 238,2069 238,2073 233,2073" fill="#00ff41"/>
+<polygon points="248,2028 392,2028 392,2034 398,2034 398,2096 392,2096 392,2102 248,2102 248,2096 242,2096 242,2034 248,2034" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="320.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">AdGuard</text>
+<text x="320.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">name -&gt; proxy</text>
+<rect x="401" y="2063" width="12" height="4" fill="#00ff41"/>
+<polygon points="413,2057 418,2057 418,2061 421,2061 421,2069 418,2069 418,2073 413,2073" fill="#00ff41"/>
+<polygon points="428,2028 572,2028 572,2034 578,2034 578,2096 572,2096 572,2102 428,2102 428,2096 422,2096 422,2034 428,2034" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="500.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">Traefik</text>
+<text x="500.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">TLS, routing</text>
+<rect x="581" y="2063" width="12" height="4" fill="#00ff41"/>
+<polygon points="593,2057 598,2057 598,2061 601,2061 601,2069 598,2069 598,2073 593,2073" fill="#00ff41"/>
+<polygon points="608,2028 752,2028 752,2034 758,2034 758,2096 752,2096 752,2102 608,2102 608,2096 602,2096 602,2034 608,2034" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
+<text x="680.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">Tinyauth</text>
+<text x="680.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">signed in?</text>
+<rect x="761" y="2063" width="12" height="4" fill="#00ff41"/>
+<polygon points="773,2057 778,2057 778,2061 781,2061 781,2069 778,2069 778,2073 773,2073" fill="#00ff41"/>
+<polygon points="788,2028 932,2028 932,2034 938,2034 938,2096 932,2096 932,2102 788,2102 788,2096 782,2096 782,2034 788,2034" fill="#1a1f1a" stroke="#00ff41" stroke-width="2"/>
+<text x="860.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">Pocket ID</text>
+<text x="860.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">passkey</text>
+<rect x="941" y="2063" width="12" height="4" fill="#00ff41"/>
+<polygon points="953,2057 958,2057 958,2061 961,2061 961,2069 958,2069 958,2073 953,2073" fill="#00ff41"/>
+<polygon points="968,2028 1112,2028 1112,2034 1118,2034 1118,2096 1112,2096 1112,2102 968,2102 968,2096 962,2096 962,2034 968,2034" fill="#1a1f1a" stroke="#3d453d" stroke-width="2"/>
+<text x="1040.0" y="2060" font-size="22" fill="#00ff41" text-anchor="middle">service</text>
+<text x="1040.0" y="2088" font-size="18" fill="#7fa88a" text-anchor="middle">the app</text>
+<text x="62" y="2138" font-size="20" fill="#7fa88a" text-anchor="start">Away from home the first hop is Tailscale. Apps with their own OIDC sign in with Pocket</text>
+<text x="62" y="2166" font-size="20" fill="#7fa88a" text-anchor="start">ID directly.</text>
+<polygon points="1166,1966 1754,1966 1754,1972 1760,1972 1760,2202 1754,2202 1754,2208 1166,2208 1166,2202 1160,2202 1160,1972 1166,1972" fill="#1e241e" stroke="#3d453d" stroke-width="2"/>
+<text x="1182" y="2008" font-size="18" fill="#c8ffd4" text-anchor="start" font-family="'Press Start 2P', 'JetBrains Mono', monospace">KEEPING IT RUNNING</text>
+<rect x="1184" y="2035" width="10" height="10" fill="#00ff41"/>
+<text x="1202" y="2048" font-size="22" fill="#d8ffe0" text-anchor="start">Ansible + unattended-upgrades</text>
+<text x="1598.8" y="2048" font-size="20" fill="#7fa88a" text-anchor="start">patching</text>
+<rect x="1184" y="2065" width="10" height="10" fill="#00ff41"/>
+<text x="1202" y="2078" font-size="22" fill="#d8ffe0" text-anchor="start">Renovate</text>
+<text x="1321.6" y="2078" font-size="20" fill="#7fa88a" text-anchor="start">daily PRs, patches auto-merge</text>
+<rect x="1184" y="2095" width="10" height="10" fill="#00ff41"/>
+<text x="1202" y="2108" font-size="22" fill="#d8ffe0" text-anchor="start">Gatus, Beszel, ntfy</text>
+<text x="1202" y="2134" font-size="20" fill="#7fa88a" text-anchor="start">checks, metrics, alerts</text>
+<rect x="1184" y="2151" width="10" height="10" fill="#00ff41"/>
+<text x="1202" y="2164" font-size="22" fill="#d8ffe0" text-anchor="start">Healthchecks.io</text>
+<text x="1414.0" y="2164" font-size="20" fill="#7fa88a" text-anchor="start">off-site heartbeat</text>
+<rect x="1184" y="2181" width="10" height="10" fill="#00ff41"/>
+<text x="1202" y="2194" font-size="22" fill="#d8ffe0" text-anchor="start">n8n</text>
+<text x="1255.6" y="2194" font-size="20" fill="#7fa88a" text-anchor="start">no-model upkeep jobs</text>
+<rect width="1800" height="2248" fill="url(#scan)" pointer-events="none"/>
 </svg>
